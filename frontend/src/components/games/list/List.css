@@ -1,0 +1,55 @@
+.List {
+    padding: 20px;
+}
+
+.List h2 {
+    margin-bottom: 20px;
+}
+
+.filter-section {
+    margin-bottom: 20px;
+    padding: 10px;
+    background-color: #f0f0f0;
+}
+
+.filter-section label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.filter-section select {
+    padding: 5px;
+    font-size: 14px;
+}
+
+.loading {
+    padding: 20px;
+    text-align: center;
+}
+
+.meetings-container {
+    margin-top: 20px;
+}
+
+.meetings-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.meetings-table th,
+.meetings-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+.meetings-table th {
+    background-color: #e0e0e0;
+}
+
+.no-meetings {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+}
