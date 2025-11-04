@@ -1,0 +1,15 @@
+{
+    "app": {
+        "port": 3000,
+        "name": "Schedule Management API",
+        "secret": "MySecret",
+        "jwtSecret": "JwtSecret"
+    },
+    "db": {
+        "host": "localhost",
+        "port": 3309,
+        "username": "root",
+        "password": "",
+        "database": "schedule_management"
+    }
+}
