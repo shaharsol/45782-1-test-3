@@ -1,4 +1,4 @@
-version: '3.8'
+# version: '3.8'
 name: Lihi-test-03
 # services - here i am going to list containers that i want to build
 # each service, actually describes a docker run command
