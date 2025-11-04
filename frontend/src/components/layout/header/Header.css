@@ -1,0 +1,38 @@
+/* Header.css */
+
+.Header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.75rem 1.5rem;
+    background-color: #f8f9fa;
+    /* light neutral */
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border-bottom: 1px solid #ddd;
+}
+
+.Header>div {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.Header>button {
+    margin-left: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    background-color: #fff;
+    color: #007bff;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.95rem;
+    transition: background-color 0.15s ease;
+}
+
+.Header>button:hover {
+    background-color: #f0f0f0;
+}
+
+.Header>button:active {
+    background-color: #e8e8e8;
+}
