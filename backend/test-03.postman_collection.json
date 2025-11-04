@@ -1,0 +1,78 @@
+{
+	"info": {
+		"_postman_id": "ba75381f-09e9-4e73-a54e-3e4b6dcf80f6",
+		"name": "test-03",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47920196"
+	},
+	"item": [
+		{
+			"name": "getAllDevTeams",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/devTeams",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"devTeams"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "getByDevTeam",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:3000/meetings/5a9b6c2e-f9c2-4ec1-a67d-9e643f624b54",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"meetings",
+						"5a9b6c2e-f9c2-4ec1-a67d-9e643f624b54"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "newMeeting",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"devTeamId\": \"5a9b6c2e-f9c2-4ec1-a67d-9e643f624b54\",\r\n  \"description\":\"new year meeting\",\r\n  \"room\":\"310\",\r\n  \"startedAt\": \"2025-11-04 10:00:00\",\r\n  \"endedAt\":\"2025-11-04 12:00:00\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:3000/meetings/",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "3000",
+					"path": [
+						"meetings",
+						""
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

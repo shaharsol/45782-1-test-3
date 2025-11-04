@@ -1,0 +1,63 @@
+/* NewMeeting.css */
+
+.NewMeeting {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    font-family: 'Arial', sans-serif;
+}
+
+.NewMeeting form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.NewMeeting select,
+.NewMeeting input {
+    padding: 10px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.NewMeeting select:focus,
+.NewMeeting input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.2);
+}
+
+.NewMeeting button {
+    padding: 12px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #007bff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+.NewMeeting button:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+
+.NewMeeting button:active {
+    transform: translateY(0);
+}
+
+.NewMeeting input[type="date"] {
+    padding: 8px;
+}
+
+/* Optional: placeholder styling */
+.NewMeeting input::placeholder {
+    color: #aaa;
+    font-style: italic;
+}
