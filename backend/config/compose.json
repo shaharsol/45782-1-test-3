@@ -1,0 +1,7 @@
+{
+    "db": {
+        "database": "meetings_db",
+        "host": "weezer-db-compose",
+        "port": 3306
+    }
+}
